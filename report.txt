@@ -1,0 +1,15 @@
+Task 5 – Final Reflection Report
+
+This internship provided hands-on exposure to the complete data analytics lifecycle,
+from raw data understanding to statistical analysis and insight generation.
+
+In Task 1, I learned how to clean, preprocess, and prepare raw data for analysis.
+Task 2 helped me explore data visually and identify meaningful patterns.
+Task 3 focused on KPI definition, segmentation, and interactive dashboard creation.
+Task 4 introduced hypothesis testing and statistical reasoning using t-tests.
+
+One of the key takeaways from this internship was understanding that data insights
+must be supported by proper statistical validation rather than visual trends alone.
+
+Overall, this internship strengthened my skills in data cleaning, exploratory analysis,
+dashboarding, and hypothesis testing, and enhanced my confidence in working with real-world datasets.
